@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaskerkuStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <a href="index.html">MaskerkuStore</a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link active">HOME</a>
+                <a href="katalog.html" class="nav-link">Katalog</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </nav>
+            <button class="cart-btn" aria-label="Keranjang Belanja">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Background -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="https://media.gq.com/photos/5fa42bde0dde28551b02e44e/16%3A9/w_2000%2Ch_1125%2Cc_limit/FASHMASK.jpg" alt="People wearing various protective masks">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Maskerku Store</h1>
+            <p class="hero-subtitle">Masker Dengan Kualitas Mantep</p>
+        </div>
+    </section>
+
+    <!-- Featured Carousel Section -->
+    <section class="carousel-section">
+        <div class="carousel-container">
+            <div class="carousel-wrapper">
+                <img src="image.jpg" alt="Featured mask product" class="carousel-image">
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+<!-- Products Grid Section -->
+<section class="products-section" id="catalog">
+    <h2 style="text-align: center; margin-bottom: 2rem; color: #8b795e; font-size: 2rem;">Produk Unggulan</h2>
+    <div class="products-grid">
+        <!-- Product 1: Masker Medis (link ke Masker Bedah) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtaBmCqaL7WROlRTUP4tLOqEqAjOkd7moxNQ&s" alt="Masker Medis">
+            </div>
+            <h3 class="product-title">Masker Bedah</h3>
+            <a href="katalog.html#masker-bedah" class="product-button">Selengkapnya</a>
+        </div>
+        <!-- Product 2: Masker Respirator -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwwYrCdzB0tpxlhqzC0ojP89Gof21SNVRk_w&s" alt="Masker Respirator">
+            </div>
+            <h3 class="product-title">Masker Respirator</h3>
+            <a href="katalog.html#masker-respirator" class="product-button">Selengkapnya</a>
+        </div>
+        <!-- Product 3: Masker Kain -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://fashionista.com/.image/ar_4%3A3%2Cc_fill%2Ccs_srgb%2Cq_auto%3Agood%2Cw_1200/MTcxNDEyMTMzNTA5MDgxMDcw/mask-promo.png" alt="Masker Kain">
+            </div>
+            <h3 class="product-title">Masker Kain</h3>
+            <a href="katalog.html#masker-kain" class="product-button">Selengkapnya</a>
+        </div>
+        <!-- Product 4: Masker Khusus -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="data:image/jpeg;base64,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" alt="Masker Khusus">
+            </div>
+            <h3 class="product-title">Masker Khusus</h3>
+            <a href="katalog.html#masker-khusus" class="product-button">Selengkapnya</a>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-header">
+            <h2>Kontak</h2>
+            <span class="toggle-icon">▼</span>
+        </div>
+        <div class="contact-content">
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank" class="social-link instagram" title="Instagram">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.322a1.44 1.44 0 110 2.881 1.44 1.44 0 010-2.881z"/>
+                    </svg>
+                </a>
+                <a href="https://whatsapp.com" target="_blank" class="social-link whatsapp" title="WhatsApp">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-4.947 1.227l-.356.214-3.71-.973.992 3.622-.235.374a9.861 9.861 0 001.516 5.394 9.88 9.88 0 007.572 3.914h.006c2.605 0 5.05-1.017 6.89-2.863a9.886 9.886 0 002.064-6.01 9.841 9.841 0 00-1.513-5.282 9.88 9.88 0 00-7.378-3.983M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12 12-5.383 12-12S18.617 0 12 0z"/>
+                    </svg>
+                </a>
+                <a href="https://shopee.com" target="_blank" class="social-link shopee" title="Shopee">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/>
+                        <path d="M12 6c-3.314 0-6 2.686-6 6s2.686 6 6 6 6-2.686 6-6-2.686-6-6-6zm0 2c2.209 0 4 1.791 4 4s-1.791 4-4 4-4-1.791-4-4 1.791-4 4-4z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MaskerkuStore</h3>
+                <p>Toko masker online terpercaya dengan kualitas terbaik.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Tautan Cepat</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="katalog.html">Katalog</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Hubungi Kami</h4>
+                <p>Email: info@maskerkustore.com</p>
+                <p>Telepon: +62 123 4567 890</p>
+                <p>Alamat: Jakarta, Indonesia</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MaskerkuStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
